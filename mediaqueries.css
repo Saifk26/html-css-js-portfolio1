@@ -101,3 +101,8 @@
     text-align: justify;
   }
 }
+@media screen and (max-width: 900px) {
+  #projects .details-container {
+    flex: 1 1 100%;
+  }
+}

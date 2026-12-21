@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0f766e"/><stop offset="1" stop-color="#4f46e5"/></linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#bg)"/>
+  <circle cx="700" cy="80" r="150" fill="#ffffff" fill-opacity=".07"/>
+  <circle cx="80" cy="450" r="170" fill="#ffffff" fill-opacity=".06"/>
+  <!-- database cylinder -->
+  <g transform="translate(110 120)">
+    <path d="M0 40 V220 A90 30 0 0 0 180 220 V40" fill="#ffffff"/>
+    <ellipse cx="90" cy="40" rx="90" ry="30" fill="#ccfbf1"/>
+    <path d="M0 100 A90 30 0 0 0 180 100" fill="none" stroke="#99f6e4" stroke-width="8"/>
+    <path d="M0 160 A90 30 0 0 0 180 160" fill="none" stroke="#99f6e4" stroke-width="8"/>
+    <rect x="62" y="186" width="56" height="14" rx="7" fill="#0f766e"/>
+  </g>
+  <!-- ER tables -->
+  <g stroke-linecap="round">
+    <path d="M360 175 H430 M560 175 V300" stroke="#ffffff" stroke-width="5" stroke-dasharray="2 0" fill="none" opacity=".85"/>
+  </g>
+  <g>
+    <rect x="438" y="98" width="250" height="160" rx="14" fill="#1e1b4b" fill-opacity=".25"/>
+    <rect x="430" y="90" width="250" height="160" rx="14" fill="#ffffff"/>
+    <rect x="430" y="90" width="250" height="40" rx="14" fill="#a5b4fc"/><rect x="430" y="116" width="250" height="14" fill="#a5b4fc"/>
+    <g stroke-linecap="round" stroke-width="11">
+      <path d="M452 110 H560" stroke="#1e1b4b"/>
+      <path d="M452 158 H480" stroke="#f59e0b"/><path d="M496 158 H640" stroke="#1e1b4b"/>
+      <path d="M452 188 H480" stroke="#e5e7eb"/><path d="M496 188 H620" stroke="#c7d2fe"/>
+      <path d="M452 218 H480" stroke="#e5e7eb"/><path d="M496 218 H600" stroke="#c7d2fe"/>
+    </g>
+  </g>
+  <g>
+    <rect x="488" y="308" width="200" height="130" rx="14" fill="#1e1b4b" fill-opacity=".25"/>
+    <rect x="480" y="300" width="200" height="130" rx="14" fill="#ffffff"/>
+    <rect x="480" y="300" width="200" height="40" rx="14" fill="#5eead4"/><rect x="480" y="326" width="200" height="14" fill="#5eead4"/>
+    <g stroke-linecap="round" stroke-width="11">
+      <path d="M500 320 H590" stroke="#134e4a"/>
+      <path d="M500 368 H528" stroke="#f59e0b"/><path d="M544 368 H650" stroke="#134e4a"/>
+      <path d="M500 398 H528" stroke="#e5e7eb"/><path d="M544 398 H630" stroke="#99f6e4"/>
+    </g>
+  </g>
+  <!-- crow's foot -->
+  <path d="M545 300 L560 282 L575 300 M560 282 V300" stroke="#ffffff" stroke-width="5" fill="none" stroke-linecap="round"/>
+  <path d="M548 262 H572" stroke="#ffffff" stroke-width="5" stroke-linecap="round"/>
+</svg>

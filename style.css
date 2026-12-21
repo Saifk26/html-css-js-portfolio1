@@ -599,3 +599,25 @@ a:hover {
   border-radius: 1.5rem;
   box-shadow: 0 0.75rem 1.5rem rgba(30, 27, 75, 0.18);
 }
+
+/* PROJECT GRID (5 cards: 3 + 2 on desktop) */
+
+#projects .about-containers {
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+#projects .details-container {
+  flex: 0 1 calc((100% - 4rem) / 3);
+  min-width: 260px;
+}
+
+.about-containers .details-container:nth-child(4) {
+  background: #fffbeb;
+  border-color: #fcd34d;
+}
+
+.about-containers .details-container:nth-child(5) {
+  background: #f5f3ff;
+  border-color: #c4b5fd;
+}
